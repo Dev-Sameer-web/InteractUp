@@ -1,0 +1,6 @@
+{
+  "name": "InteractUp — Youth Leadership & Community Platform",
+  "description": "Official InteractUp digital ecosystem for youth leadership, public speaking, university immersion, startup collaboration, and community impact.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
